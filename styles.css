@@ -57,7 +57,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   justify-content: center;
   gap: 10px;
   min-height: 46px;
-  padding: 14px 22px;
+  padding: 12px 22px;
   border: 2px solid var(--primary);
   border-radius: var(--radius);
   font: 500 18px/1 var(--font);
@@ -72,6 +72,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .btn__icon {
   width: 26px;
   height: 26px;
+  margin-block: -4px;
   background-color: currentColor;
   -webkit-mask: url("assets/contact-icon.png") center / contain no-repeat;
   mask: url("assets/contact-icon.png") center / contain no-repeat;
@@ -279,7 +280,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   :root { --h1: clamp(52px, 4.45vw, 64px); --h1-lh: 1.33; --h2: clamp(38px, 3.34vw, 48px); --h2-lh: 1.46; }
 
   .site-header { position: static; box-shadow: none; border-bottom: 1px solid var(--header-border); background: transparent; }
-  .site-header__bar { max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 6.94vw, 100px); min-height: 100px; gap: clamp(24px, 4.86vw, 70px); }
+  .site-header__bar { max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 6.94vw, 100px); min-height: 100px; gap: clamp(16px, calc((100vw - 1000px) * .17), 70px); }
   .header-actions { display: none; }
   .backdrop { display: none; }
 
@@ -297,8 +298,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
     overflow: visible;
   }
   .nav__top, .nav__link img { display: none; }
-  .nav__list { flex-direction: row; gap: 26px; padding: 0; margin-inline: auto; }
-  .nav__link { padding: 10px; font: 500 18px/1 var(--font); color: var(--ink); }
+  .nav__list { flex-direction: row; gap: clamp(12px, calc((100vw - 1100px) * .04 + 12px), 26px); padding: 0; margin-inline: auto; }
+  .nav__link { padding: 10px; font: 500 16px/1 var(--font); color: var(--ink); white-space: nowrap; }
   .nav__cta { margin: 0; }
   .site-header .logo img { width: 158px; }
 
@@ -328,6 +329,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .cards { flex: 0 1 594px; gap: 40px; }
   .why__arrow { display: block; position: absolute; left: 40%; top: -32px; width: 26px; height: auto; opacity: .9; }
   .why__chevrons { width: 137px; bottom: 33px; }
+}
+
+@media (min-width: 1280px) {
+  .nav__link { font-size: 18px; }
 }
 
 @media (min-width: 1440px) {
